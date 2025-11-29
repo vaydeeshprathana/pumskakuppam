@@ -1,0 +1,6 @@
+// ... existing code ...
+export const metadata: Metadata = {
+  title: "PUMS Kakuppam — School Attendance",
+  description: "Attendance dashboard for PUMS Kakuppam School",
+};
+// ... existing code ...
